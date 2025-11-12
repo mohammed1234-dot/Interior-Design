@@ -1,0 +1,72 @@
+body{
+    text-align: center;
+    background-image: url(../images/2056609.webp);
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color:antiquewhite;
+    border-radius: 20px;
+    box-shadow: 0 2px 4px rgba(67, 166, 220, 1);
+}  
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}      
+::placeholder {
+    color: #999;
+}
+input[type="radio"] {
+    margin-right: 35px;
+}
+input[type="checkbox"] {
+    margin-right: 20px;
+}   
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: rgb(253, 249, 243);
+}
+input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+fieldset #n{
+    background-color: rgb(253, 249, 243);
+    border-radius: 5px;
+}
+fieldset #i{
+    border-radius: 5px;
+    background-color: rgb(253, 249, 243);
+}
+fieldset #gender{
+    background-color: rgb(253, 249, 243);
+    border-radius: 5px;
+}
+fieldset #c{
+    background-color: rgb(253, 249, 243);
+    border-radius: 5px;
+}
+fieldset #p{
+    border-radius: 20px;
+}

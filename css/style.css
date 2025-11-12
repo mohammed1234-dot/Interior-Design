@@ -1,0 +1,220 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color-var:White;
+    --color-varh3:White;
+    --color-var1:grey;
+    --font-size-var:20px;
+    --font-size-h2:32px;
+    --font-size-h3:42px;
+    --background-color: #f44336 ;
+    --padding: 100px;
+    --padding-p: 30px;
+}
+/* general styling */
+.home{
+    width: 80%;
+    margin-left: 20%;
+    right: 0;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.home h1{
+    font-size: 64px;
+    color: black;
+    padding-top: 60px;
+}
+/* nav styling */
+nav{
+    background-color: var(--background-color);
+    width: 20%;
+    height: 100vh;
+    padding: 30px;
+    color: var(--color-var);
+    position: fixed;
+}
+nav h2{
+    font-size: var(--font-size-h2);
+    padding-top: 60px;
+    padding-bottom: 30px;
+}
+nav ul{
+    text-decoration: none;
+    list-style: none;
+}
+nav li{
+    padding: 20px;
+    width: 100%;
+    font-size: var(--font-size-var);
+}
+nav li:hover{
+    background-color: var(--color-var1);
+    color: black;
+    font-size: 22px;
+}
+nav a{
+    text-decoration: none;
+    color: var(--color-var);
+}
+/* nav end */
+
+.home h3{
+    font-size: var(--font-size-h3);
+    color: var(--background-color);
+    position: relative;   
+}
+.home h3::after{
+    content: "";
+    width: 60px;
+    height: 10px;
+    border-radius: 10px;
+    background-color: var(--background-color);
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+/* pictures styling */
+.pics{
+    padding-top: var(--padding);
+    padding-bottom: var(--padding);
+    
+}
+.pics img{
+    float: left;
+    width: 50%;
+    padding: 10px;
+    opacity: 0.8;
+}
+.pics img:hover{
+    opacity: 1;
+}
+/* service styling */
+.service p{
+ padding-top: var(--padding-p);
+ font-size: var(--font-size-var);
+}
+/* Designers style */
+.designers{
+    padding-top: var(--padding);
+    
+}
+.designers p{
+    padding-top: var(--padding-p);
+    font-size: var(--font-size-var);
+}
+.designers div{
+    background-color: lightgrey;
+    width: 30.33%;
+    float: left;
+    margin: 1%;
+    padding: 15px; 
+}
+.designers img{
+    width: 100%; 
+}
+.designers h4{
+    font-size: var(--font-size-h2);
+    padding: 5px;
+}
+.designers h5{
+    color: darkgray;
+    font-size: var(--font-size-var);
+    padding: 5px;
+}
+
+/* packages styling */
+.Packages{
+    padding-top: var(--padding);
+} 
+.Packages p{
+    padding-top: var(--padding-p);
+    font-size: var(--font-size-var);
+}
+.Packages div{
+    float: left;
+    width: 50%;
+    text-align: center;
+   padding: 15px;
+    padding-top: var(--padding-p);
+}
+.Packages ul{
+     list-style: none;
+}
+.Packages li{
+    border-bottom: 1px solid darkgray;
+    background-color: rgb(241, 236, 236);
+    font-size: var(--font-size-var);
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+.basic #basic{
+    background-color: darkgray;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    color: var(--color-var);
+    font-size: var(--font-size-h2);
+}
+.pro #pro{
+    background-color: var(--background-color);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    color: var(--color-var);
+    font-size: var(--font-size-h2);
+}
+.pro button{
+    width: 100px;
+    height: 40px;
+    background: var(--background-color);
+    border: none;
+    border-radius: 5px;
+    color: var(--color-var);
+}
+.basic button{
+    width: 100px;
+    height: 40px;
+    background-color: darkgray;
+    border: none;
+    border-radius: 5px;
+    color: var(--color-var);
+}
+.Packages button:hover{
+    background-color: lightgrey;
+}
+
+/* Contact styling */
+.contact{
+    padding-top: var(--padding);
+}
+.contact p{
+    padding-top: var(--padding-p);
+    font-size: var(--font-size-var);
+}
+.contact input{
+    width: 100%;
+    height: 30px;
+    margin: auto;
+}
+.contact input[type="submit"]{
+    background-color: var(--background-color);
+    margin-top: 30px;
+    border: none;
+    border-radius: 7px;
+    height: 50px;
+    font-size: var(--font-size-var);
+    color: var(--color-var);
+}
+.poweredby{
+    background-color: lightgray;
+    color: var(--background-color);
+    padding: 50px;
+    margin-top: var(--padding);
+    padding-right: 50px;
+    
+}
+
+.clean{
+    clear: both;
+}
